@@ -8,19 +8,18 @@ import 'dart:io' show Platform;
 
 import 'screens/todo.dart';
 
+import 'screens/lectureNine.dart';
+
 void main() {
-  if (Platform.isLinux || Platform.isWindows || Platform.isMacOS) {
-    sqfliteFfiInit();
-    databaseFactory = databaseFactoryFfi;
-  }
+
   runApp(const MainApp());
 }
 
 class MainApp extends StatelessWidget {
   const MainApp({super.key});
-
+  
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(home: LoginScreen());
+    return  MaterialApp(home: LectureNine());
   }
 }
